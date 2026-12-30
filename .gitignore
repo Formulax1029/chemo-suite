@@ -1,0 +1,21 @@
+# Exported images and archives (above the 100 MiB Git limit; use Releases)
+*.tar.gz
+*.tar
+*.zip
+
+# Model weights and training caches (attach to a Release if needed)
+*.pt
+*.pth
+*.ckpt
+
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Data and temporary files
+preds.csv
+*.log
+.DS_Store
