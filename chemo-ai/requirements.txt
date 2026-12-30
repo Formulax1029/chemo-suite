@@ -1,0 +1,6 @@
+# Install after the CPU-only torch wheel:
+# pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0+cpu
+# pip install -r requirements.txt
+chemprop==2.3.1
+rdkit==2026.9.2
+typer==0.30.1
